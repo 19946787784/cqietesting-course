@@ -30,11 +30,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：/baseNurseInfo/page{currentPage:1,pageSize:10} 返回 SUCCESS、total=0、data=[]；而库中 base_nurse_info 有 7 条记录，管理员按规格应可见全部人员。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "02c75c999405321a9f813dafd36b65d1",
+      "bugId": "BUG-ORG03-01"
     },
     {
       "id": "TC-RV-002",
@@ -57,11 +60,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：/baseNurseInfo/page{currentPage:1,pageSize:10} 返回 SUCCESS、total=0、data=[]；而库中 base_nurse_info 有 7 条记录，管理员按规格应可见全部人员。 默认分页请求同样返回 0 条。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "2a7d8ec6678e2942adfa78efaa9dc63a",
+      "bugId": "BUG-ORG03-01"
     },
     {
       "id": "TC-RV-003",
@@ -84,11 +90,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：/baseNurseInfo/page{currentPage:1,pageSize:10} 返回 SUCCESS、total=0、data=[]；而库中 base_nurse_info 有 7 条记录，管理员按规格应可见全部人员。 无数据可供筛选。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "b816ff3b8a6e8d467fcbbd58e54c314f",
+      "bugId": "BUG-ORG03-01"
     },
     {
       "id": "TC-RV-004",
@@ -112,11 +121,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：/baseNurseInfo/save 传业务字段（nurseName、sex、age、departmentId、userName、phoneNumber、hospitalId）返回 UNKNOWN_ERROR「参数错误：未知异常，请联系客服」；后端日志为 java.lang.NullPointerException: Cannot invoke \"BaseUserInfo.getUserName()\" because \"baseUserInfo\" is null，接口缺少参数校验与异常处理。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "434768675897ef40628ead56d239d794",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-005",
@@ -139,11 +151,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：save 传空对象 {} 返回 UNKNOWN_ERROR、message=参数错误：未知异常，请联系客服，未返回任何字段级必填提示。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "29744abc53097c16b13b7be67dc5a40d",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-006",
@@ -166,11 +181,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：save 传 userName=itnurse03、phoneNumber=abc、name=三个空格，均返回同一个「未知异常」，系统无法区分格式非法与正常提交。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "71edc3559038f80c65980ddc6243aeae",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-007",
@@ -193,11 +211,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：新增接口 BUG-ORG03-02 抛空指针异常不可用，本用例前置数据无法构造。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "2b16a4b4e2c454d958406b9e57208cb9",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-008",
@@ -221,11 +242,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "/baseAdmin/updateNurseInfo 需既有人员 id，而列表接口返回 0 条，无法取得可编辑记录（BUG-ORG03-01）。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "64af1efef6dde621cf812cba5ff06a06",
+      "bugId": "BUG-ORG03-01"
     },
     {
       "id": "TC-RV-009",
@@ -248,11 +272,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：新增接口 BUG-ORG03-02 抛空指针异常不可用，本用例前置数据无法构造。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "94264ee288fdd6f457d292a5a3f9d6dc",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-010",
@@ -275,11 +302,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：新增接口 BUG-ORG03-02 抛空指针异常不可用，本用例前置数据无法构造。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "eb7a2a97f90e865dbe5f9f9f36a53243",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-011",
@@ -302,11 +332,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：新增接口 BUG-ORG03-02 抛空指针异常不可用，本用例前置数据无法构造。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "e64310d0d251a2e1d35b17c5b19958b8",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-012",
@@ -330,10 +363,13 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "阻塞：系统未提供医护批量导入接口（/baseNurseInfo/* 无 import/upload）。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "4fbdd23eb0649a9b589b6246871d85a6",
       "bugId": ""
     },
     {
@@ -357,10 +393,13 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "阻塞：系统未提供医护批量导入接口（/baseNurseInfo/* 无 import/upload）。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "75f11572b3dcc65e3da3f0d8fded6362",
       "bugId": ""
     },
     {
@@ -384,10 +423,13 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "阻塞：系统未提供医护批量导入接口（/baseNurseInfo/* 无 import/upload）。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "e96e5962fb5944c06f334f75dec8951b",
       "bugId": ""
     },
     {
@@ -410,10 +452,13 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "阻塞：系统未提供医护批量导入接口（/baseNurseInfo/* 无 import/upload）。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "eba606c075c4a363cf0d7d543671526b",
       "bugId": ""
     },
     {
@@ -438,11 +483,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：列表接口 BUG-ORG03-01 返回 0 条，无可操作的既有记录。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "89947ee840cea16b199ef8a99e510a70",
+      "bugId": "BUG-ORG03-01"
     },
     {
       "id": "TC-RV-017",
@@ -465,11 +513,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：列表接口 BUG-ORG03-01 返回 0 条，无可操作的既有记录。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "9b320cd1d40d123b1018cbf9dfee1818",
+      "bugId": "BUG-ORG03-01"
     },
     {
       "id": "TC-RV-018",
@@ -492,11 +543,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：列表接口 BUG-ORG03-01 返回 0 条，无可操作的既有记录。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "35618724184413451348fe051653b7ef",
+      "bugId": "BUG-ORG03-01"
     },
     {
       "id": "TC-RV-019",
@@ -519,11 +573,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：空对象保存返回「参数错误：未知异常，请联系客服」，后端抛空指针，非参数校验拦截（BUG-ORG03-02）。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "8688e463998580228f1c42af83560d5d",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-020",
@@ -546,11 +603,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：相同 userName 重复提交同样返回「未知异常」，无法判断唯一性校验是否存在，用户侧得不到「账号已存在」类提示（BUG-ORG03-02）。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "3a3c9d0814687a4bcce78bd1e2cc2be2",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-021",
@@ -573,11 +633,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：phoneNumber=abc 与空白姓名均返回同一「未知异常」，格式与长度校验不可验证、提示缺失（BUG-ORG03-02）。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "7d8011fd37478e718f4b3f1af9203ce3",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-022",
@@ -600,10 +663,13 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "阻塞：系统仅 1 个管理员账号（admin / 005888），无低权限账号可构造越权。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "cee37aedce27a9c60eae1a1dfb7a2aa4",
       "bugId": ""
     },
     {
@@ -627,11 +693,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：部门 id 非法时同样返回「未知异常」，依赖校验行为被异常掩盖，无法判定（BUG-ORG03-02）。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "3198b37046feb954a69663361b15ef23",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-024",
@@ -654,11 +723,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：新增接口 BUG-ORG03-02 抛空指针异常不可用，本用例前置数据无法构造。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "87316a69f274ee725231e2e6c0fb4cdc",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-025",
@@ -680,10 +752,13 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "通过",
+      "actual": "实测：无 token 调用 /baseNurseInfo/page 返回 success=false、code=LOGIN_ERROR、message=token为空；无效 token 返回 token失效，请重新登录，未返回任何人员数据。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "ee437e856eb4e5f220c41b78a67cdf0a",
       "bugId": ""
     },
     {
@@ -706,10 +781,13 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "阻塞：系统仅 1 个管理员账号（admin / 005888），无低权限账号可构造越权。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "32e0e725fc479d12ad6316ca2caa7784",
       "bugId": ""
     },
     {
@@ -731,11 +809,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：/baseNurseInfo/page（20 条/页）连续 5 次耗时 2047/2060/2058/2060/2043 ms，均值约 2054 ms，超过 NFR-1 的 2000 ms。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "44ea6ed1a2779eba48dbde09b2ce6302",
+      "bugId": "BUG-ORG03-03"
     },
     {
       "id": "TC-RV-028",
@@ -756,11 +837,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：同上 5 次采样全部大于 2040 ms，未满足分页查询 ≤2000 ms 指标。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "6e2b1e9c7a8235c92adabf2b451e308d",
+      "bugId": "BUG-ORG03-03"
     },
     {
       "id": "TC-RV-029",
@@ -781,10 +865,13 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "阻塞：100 并发压测需独立环境与脚本，当前单机演示环境不宜执行。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "0835b8169bf9a4c68dbfc75df67f495c",
       "bugId": ""
     },
     {
@@ -805,11 +892,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：新增返回「未知异常」且库中无新增记录（7 条未变），保存成功与列表可见均未达成（BUG-ORG03-02）。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "58e0e360ffd9a217ef5925fad148b76c",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-031",
@@ -829,11 +919,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：新增接口 BUG-ORG03-02 抛空指针异常不可用，本用例前置数据无法构造。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "e379187fcb839624fa6cbfe82e760e57",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-032",
@@ -853,11 +946,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：必填为空仅返回「未知异常」，未逐字段提示缺失项（BUG-ORG03-02）。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "30e0438e89fdf30ad3d933fdae2a7fc2",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-033",
@@ -877,11 +973,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：列表接口 BUG-ORG03-01 返回 0 条，无可操作的既有记录。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "fd5b73a00b028d3c6055067f7e65f919",
+      "bugId": "BUG-ORG03-01"
     },
     {
       "id": "TC-RV-034",
@@ -901,10 +1000,13 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "阻塞：系统未提供医护批量导入接口（/baseNurseInfo/* 无 import/upload）。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "9e533643abc04f036a0824a04985f24b",
       "bugId": ""
     },
     {
@@ -926,11 +1028,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：新增接口 BUG-ORG03-02 抛空指针异常不可用，本用例前置数据无法构造。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "d694557f1f82c2368301d7d353b1878f",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-036",
@@ -951,11 +1056,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：必填为空被空指针兜底，逐字段提示未实现（BUG-ORG03-02）。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "15c860bba74a01e9412d85e9ddf6e865",
+      "bugId": "BUG-ORG03-02"
     },
     {
       "id": "TC-RV-037",
@@ -976,11 +1084,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：列表接口 BUG-ORG03-01 返回 0 条，无可操作的既有记录。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "1a3cf8673b83ae2ad4e3dc032fb50b07",
+      "bugId": "BUG-ORG03-01"
     },
     {
       "id": "TC-RV-038",
@@ -1001,11 +1112,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：列表接口 BUG-ORG03-01 返回 0 条，无可操作的既有记录。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "b6f0149c05db661450a5123e3582a760",
+      "bugId": "BUG-ORG03-01"
     },
     {
       "id": "TC-RV-039",
@@ -1026,10 +1140,13 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
+      "status": "跳过",
+      "actual": "阻塞：系统未提供医护批量导入接口（/baseNurseInfo/* 无 import/upload）。",
+      "executor": "彭鑫",
+      "studentId": "249970921",
+      "executedAt": "2026-12-29 11:57:09",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "03cbed5bce0154a568770a5680ebbc5e",
       "bugId": ""
     }
   ],

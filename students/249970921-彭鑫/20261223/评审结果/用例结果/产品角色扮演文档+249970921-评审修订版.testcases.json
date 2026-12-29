@@ -30,11 +30,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "06984a1b57659dd26c9a511a539c2b04"
     },
     {
       "id": "TC-RV-002",
@@ -57,11 +60,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "7227a4a5fca31cbd7d77d8730094866c"
     },
     {
       "id": "TC-RV-003",
@@ -84,11 +90,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "f389c54f6ca79f6648e300d881d79809"
     },
     {
       "id": "TC-RV-004",
@@ -112,11 +121,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "87bc537648be1f930275ae12784795a2"
     },
     {
       "id": "TC-RV-005",
@@ -139,11 +151,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "e779f46f447792db1ad90516b5ef8926"
     },
     {
       "id": "TC-RV-006",
@@ -166,11 +181,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "d3e68e45faad6bb5878e3759b44ee388"
     },
     {
       "id": "TC-RV-007",
@@ -193,11 +211,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "4f8492a491404431cb86b8ebf5512448"
     },
     {
       "id": "TC-RV-008",
@@ -221,11 +242,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "289e674b7eca3b91677eee4ed0f624ab"
     },
     {
       "id": "TC-RV-009",
@@ -248,11 +272,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "c96ee5d070e890634a1a3cfacbab1d36"
     },
     {
       "id": "TC-RV-010",
@@ -275,11 +302,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "d09eff0d56b2bdaa044ab072056fd5f9"
     },
     {
       "id": "TC-RV-011",
@@ -302,11 +332,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "193e046173d09b0749ebdc9e9d3f087b"
     },
     {
       "id": "TC-RV-012",
@@ -330,11 +363,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "3735815f4808bafbc37c85017edfd51a"
     },
     {
       "id": "TC-RV-013",
@@ -357,11 +393,14 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "adf130d8043c988391b91014e332dcba"
     },
     {
       "id": "TC-RV-014",
@@ -384,11 +423,14 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "ef77ff5181b6cc58371ff9218cc8b9a0"
     },
     {
       "id": "TC-RV-015",
@@ -410,11 +452,14 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "08d946e479929673769e8f0596de0c74"
     },
     {
       "id": "TC-RV-016",
@@ -438,11 +483,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "262ea531c0d28a515fc06046ad3a21c9"
     },
     {
       "id": "TC-RV-017",
@@ -465,11 +513,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "006b2cd087d60d31926feb35dd39d9a3"
     },
     {
       "id": "TC-RV-018",
@@ -492,11 +543,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "实测：产品角色扮演文档所述的「类型记录」（F-RV-01~05）为课程过程产物，非系统功能。后端 156 个接口中无对应 CRUD 接口，前端静态资源无可访问页面，数据库无对应表。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-00",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "a58ce8c711a7b7631eeffe141797ffa0"
     },
     {
       "id": "TC-RV-019",
@@ -520,11 +574,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RP2-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：/basePatientInfo/page{currentPage:1,pageSize:10} 返回 SUCCESS、total=0、data=[]；库中 base_patient_info 有 24 条患者记录，建档后无法在列表检索到。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-ORG06-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "02fed47b3803ab2204c8684c78b51e0d"
     },
     {
       "id": "TC-RV-020",
@@ -547,11 +604,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RP2-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：默认分页请求同样返回 total=0（库中 24 条），默认列表为空。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-ORG06-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "a419e430e42280132370b852501ddb0d"
     },
     {
       "id": "TC-RV-021",
@@ -574,11 +634,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RP2-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：列表接口返回 0 条（BUG-ORG06-01），无数据可筛选。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-ORG06-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "77ff412d02b0798b318c649742d6edc7"
     },
     {
       "id": "TC-RV-022",
@@ -602,11 +665,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RP2-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "通过",
+      "actual": "实测：/baseDependentsInfo/page 返回 SUCCESS、total=1，记录 id=3、name=付1，家属列表可正常展示。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "af2ce0eb4fd2faf86c8ad73da05579fc"
     },
     {
       "id": "TC-RV-023",
@@ -629,11 +695,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RP2-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "通过",
+      "actual": "实测：/baseDependentsInfo/add 传空对象返回 INVALID_PARAM、message=手机号不能为空,名称不能为空，逐字段提示缺失项，符合预期。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "b8381e95e5b47e14cbb3febe5088ea05"
     },
     {
       "id": "TC-RV-024",
@@ -656,11 +725,14 @@
         "列表条数不变"
       ],
       "trace": "F-RP2-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：家属格式/超长场景需写入测试家属数据，本次未构造。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "c59d7cda23dbce40c650ef65055259c1"
     },
     {
       "id": "TC-RV-025",
@@ -683,11 +755,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RP2-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：家属重复提交需连续两次写入，本次未构造。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "518f910c9dfc28a5507a2c6e7f325621"
     },
     {
       "id": "TC-RV-026",
@@ -711,11 +786,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RP2-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：/medicalInformation/getOperationInfo/1 返回 BUSINESS_ERROR、data 为空；患者尚未录入手术信息属正常业务状态，接口却返回业务错误，前端无法区分「未录入」与「查询失败」。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-ORG08-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "c8f1ab8e54c2836b9db801df9f991191"
     },
     {
       "id": "TC-RV-027",
@@ -738,11 +816,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RP2-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：手术信息为空时接口返回 BUSINESS_ERROR 而非空结构，无法据此提示必填项（BUG-ORG08-01）。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-ORG08-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "c6c2c6e20212755e60a47f198ff81e17"
     },
     {
       "id": "TC-RV-028",
@@ -765,11 +846,14 @@
         "列表条数不变"
       ],
       "trace": "F-RP2-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：需改动真实患者/随访数据，会破坏演示环境数据一致性，不做破坏性操作。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "9020ab21869a5ab394a3693528ab35df"
     },
     {
       "id": "TC-RV-029",
@@ -792,11 +876,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RP2-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：需改动真实患者/随访数据，会破坏演示环境数据一致性，不做破坏性操作。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "8a8a20a0956bda03543c42d15589b623"
     },
     {
       "id": "TC-RV-030",
@@ -820,11 +907,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RP2-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：/recordTemplate/queryTemplateByPage 返回 SUCCESS、total=0；库中 record_template 有 7 份问卷模板，新建与发布校验无任何模板可操作。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-FOL03-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "899ccdce0ac5f47aa07038c3f6a21e63"
     },
     {
       "id": "TC-RV-031",
@@ -848,11 +938,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RP2-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：/recordProblem/queryBaseProblemByPage 返回 SUCCESS、total=0；库中 record_problem 有 91 道题目，题目与选项维护页面无数据可操作。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-FOL04-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "bd29cbf4f58217fea7ac522cbc4e917e"
     },
     {
       "id": "TC-RV-032",
@@ -875,11 +968,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RP2-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：题目列表返回 0 条（BUG-FOL04-01），无题目可编辑。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-FOL04-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "458bb43aa4c6021ede9a7412ff1e51e0"
     },
     {
       "id": "TC-RV-033",
@@ -902,11 +998,14 @@
         "列表条数不变"
       ],
       "trace": "F-RP2-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：题目列表返回 0 条（BUG-FOL04-01），无题目可编辑。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-FOL04-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "3089f3a2d394b7d25edf58e224d8662d"
     },
     {
       "id": "TC-RV-034",
@@ -929,11 +1028,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RP2-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：题目列表返回 0 条（BUG-FOL04-01），无题目可编辑。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-FOL04-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "8d84718c1d9ae3b42d9f85a7e84c694d"
     },
     {
       "id": "TC-RV-035",
@@ -957,11 +1059,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RP2-06",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：需改动真实患者/随访数据，会破坏演示环境数据一致性，不做破坏性操作。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "868153e6b1c2d9706a56780d5e02fbde"
     },
     {
       "id": "TC-RV-036",
@@ -985,11 +1090,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RP2-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：库中 record_follow_up 为 0 条，/recordFollowUp/queryBasicRecordByPage 返回 total=0，无随访记录可作答。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "ef863ea3ef300c7330df08e9e8e11b40"
     },
     {
       "id": "TC-RV-037",
@@ -1012,11 +1120,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RP2-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：无随访记录与状态数据可构造（库中 0 条）。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "cf042634c4cf70137badf2ba780d5188"
     },
     {
       "id": "TC-RV-038",
@@ -1039,11 +1150,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RP2-07",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：无随访记录可验证删除策略（库中 0 条）。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "74e1f671bd1955e57db0899e9e6f39f9"
     },
     {
       "id": "TC-RV-039",
@@ -1066,11 +1180,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "通过",
+      "actual": "实测：家属新增接口对必填为空返回「手机号不能为空,名称不能为空」，字段级提示可用。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "54e253fe97e3a5441d53827927661473"
     },
     {
       "id": "TC-RV-040",
@@ -1093,11 +1210,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：唯一字段重复需构造写入，本次未执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "e66f83c0b8d56aa26f3e60ad15fb13ef"
     },
     {
       "id": "TC-RV-041",
@@ -1120,11 +1240,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：格式非法/超长需构造写入，本次未执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "793a63ee366972c06ceb0f8a15d4ad75"
     },
     {
       "id": "TC-RV-042",
@@ -1147,11 +1270,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统仅 1 个管理员账号（admin / 005888），无低权限账号可构造越权。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "975c977fe33c6f770efd5c6d554fdb66"
     },
     {
       "id": "TC-RV-043",
@@ -1174,11 +1300,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：依赖数据不存在场景需构造写入，本次未执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "66d23cda675039d156a5a23cd9056cb2"
     },
     {
       "id": "TC-RV-044",
@@ -1201,11 +1330,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：重复提交需连续两次写入，本次未执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "388b7737beea8e19943740003fa9b99d"
     },
     {
       "id": "TC-RV-045",
@@ -1227,11 +1359,14 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "通过",
+      "actual": "实测：无 token 调用 /basePatientInfo/page 返回 success=false、code=LOGIN_ERROR、message=token为空；无效 token 返回 token失效，请重新登录。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "3c52bdbb2eb53def4fad21428defe1f0"
     },
     {
       "id": "TC-RV-046",
@@ -1253,11 +1388,14 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统仅 1 个管理员账号（admin / 005888），无低权限账号可构造越权。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "44392b12deda1788125c0277d48b724e"
     },
     {
       "id": "TC-RV-047",
@@ -1278,11 +1416,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：/basePatientInfo/page（20 条/页）连续 3 次耗时 2082/2077/2091 ms，均值约 2083 ms，超过 2000 ms 指标。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "51298d3bd9148cf30767e74b16474cd6"
     },
     {
       "id": "TC-RV-048",
@@ -1303,11 +1444,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：/baseDependentsInfo/page 耗时 2068 ms，同样超过 2000 ms 指标。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-RP2-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "e1871e0665dc13f537730a458916e02b"
     },
     {
       "id": "TC-RV-049",
@@ -1328,11 +1472,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：100 并发压测需独立环境与脚本，当前单机演示环境不宜执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "cdcbccd9f610158353b5062bf61c26d5"
     },
     {
       "id": "TC-RV-050",
@@ -1352,11 +1499,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：患者列表 total=0、问卷模板 total=0、题目 total=0，新增后无法在列表可见，验收未达成（BUG-ORG06-01/FOL03-01/FOL04-01）。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-ORG06-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "df8b99520515f2816c523d958beb4de7"
     },
     {
       "id": "TC-RV-051",
@@ -1376,11 +1526,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：唯一冲突提示需构造写入，本次未执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "48fd3c3d9a1aec4e6bb196ecbcc91863"
     },
     {
       "id": "TC-RV-052",
@@ -1400,11 +1553,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "通过",
+      "actual": "实测：家属新增必填为空返回「手机号不能为空,名称不能为空」，逐字段提示达成。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "5239ea4e2cada12f503a7f8440a8d3ca"
     },
     {
       "id": "TC-RV-053",
@@ -1424,11 +1580,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：停用被拒场景需停用唯一管理员账号，会锁死演示环境，未执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "76116f033fd2745d96d233f4a12b8baf"
     },
     {
       "id": "TC-RV-054",
@@ -1448,11 +1607,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统未提供批量导入接口。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "7800ddf87bd6e3e8274df24028d5518a"
     },
     {
       "id": "TC-RV-055",
@@ -1472,11 +1634,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "ORG-06 患者基本信息",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：患者基本信息列表 total=0（库中 24 条），随访起点数据无法检索（BUG-ORG06-01）。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-ORG06-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "fdc8c7963d3049229f339a077b5fa219"
     },
     {
       "id": "TC-RV-056",
@@ -1496,11 +1661,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "ORG-07 家属",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "通过",
+      "actual": "实测：家属列表 total=1、记录「付1」可见，联系不上患者时的兜底数据可查。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "d66587e8a21258d670fdf99522cdeac1"
     },
     {
       "id": "TC-RV-057",
@@ -1520,11 +1688,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "ORG-08 手术信息",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：/medicalInformation/getOperationInfo/1 返回 BUSINESS_ERROR，随访节点的时间基准（手术信息）无法正常读取（BUG-ORG08-01）。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-ORG08-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "d6fc1eb666fd5d7d4ed17f4c95d7c549"
     },
     {
       "id": "TC-RV-058",
@@ -1544,11 +1715,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "FOL-03 问卷管理",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：问卷模板列表 total=0（库中 7 份），评估标准化无数据支撑（BUG-FOL03-01）。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-FOL03-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "cdc64083a4c1f94d2890edb017b9e838"
     },
     {
       "id": "TC-RV-059",
@@ -1568,11 +1742,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "FOL-04 问卷题目",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "未通过",
+      "actual": "实测：题目列表 total=0（库中 91 道），评分口径无数据可验证（BUG-FOL04-01）。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "BUG-FOL04-01",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "98ae3ded20ce40b8294933948dc749c4"
     },
     {
       "id": "TC-RV-060",
@@ -1592,11 +1769,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "FOL-05 出院登记",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：需改动真实患者/随访数据，会破坏演示环境数据一致性，不做破坏性操作。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "ed90f09e70a41de750a4742c634c2df0"
     },
     {
       "id": "TC-RV-061",
@@ -1616,11 +1796,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "FOL-06 随访记录",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：库中随访记录为 0 条，康复证据链无数据可查。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "3e3fbc67bec60ce398dc1cb51ed5742d"
     },
     {
       "id": "TC-RV-062",
@@ -1641,11 +1824,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：规则校验需构造唯一冲突写入，本次未执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "b307d27b8c0210e63a31859e4d3fd45f"
     },
     {
       "id": "TC-RV-063",
@@ -1666,11 +1852,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "通过",
+      "actual": "实测：必填为空时返回「手机号不能为空,名称不能为空」，逐字段提示规则成立。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "b8dcadaab61f7cf771333312c2edd3f5"
     },
     {
       "id": "TC-RV-064",
@@ -1691,11 +1880,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：状态变更即时生效需停用账号，会锁死演示环境，未执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "b5d3a154ff9dca80d128a2fdf9aca573"
     },
     {
       "id": "TC-RV-065",
@@ -1716,11 +1908,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：删除策略待确认（文档标注 [待确认]），且无随访记录可验证。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "919798df0e16ef63145bd7c6134dad1f"
     },
     {
       "id": "TC-RV-066",
@@ -1741,11 +1936,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统未提供批量导入接口。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 12:07:13",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "955bb5b738144f755105b6e971fabba9"
     }
   ],
   "qualityGate": [

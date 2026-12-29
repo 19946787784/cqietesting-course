@@ -30,11 +30,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "e5bedfb881425de812a876a1c2aa28c9"
     },
     {
       "id": "TC-RV-002",
@@ -57,11 +60,14 @@
         "无数据时显示空状态提示"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "cd2a5335156567d8c51af8f15c400126"
     },
     {
       "id": "TC-RV-003",
@@ -84,11 +90,14 @@
         "无匹配数据时显示空结果提示，不报错"
       ],
       "trace": "F-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "add144a57fd547fe0ae980e43e53d785"
     },
     {
       "id": "TC-RV-004",
@@ -112,11 +121,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "81b27b580c312fdac6267276dfbead89"
     },
     {
       "id": "TC-RV-005",
@@ -139,11 +151,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "d743507d0bc9e6e8f8ce222f39a8cafa"
     },
     {
       "id": "TC-RV-006",
@@ -166,11 +181,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "f658cb5a4f8b8bf0c073ad2a3f236254"
     },
     {
       "id": "TC-RV-007",
@@ -193,11 +211,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "b17142a38222b26bcfa629fc771b2310"
     },
     {
       "id": "TC-RV-008",
@@ -221,11 +242,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "addb97c84d887bfb74c88b9c73381b55"
     },
     {
       "id": "TC-RV-009",
@@ -248,11 +272,14 @@
         "列表条数不变，数据库无新增记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "cd6ddface207dfee1b17baff74fc229b"
     },
     {
       "id": "TC-RV-010",
@@ -275,11 +302,14 @@
         "列表条数不变"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "96905683b0d0e7e75f5d0c2ad5218b5a"
     },
     {
       "id": "TC-RV-011",
@@ -302,11 +332,14 @@
         "列表与数据库均只有一条记录"
       ],
       "trace": "F-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "5021b7a439bc6995f68998e2f0d2aaee"
     },
     {
       "id": "TC-RV-012",
@@ -330,11 +363,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "bcca5630d65614423123bbfdda2c8ae7"
     },
     {
       "id": "TC-RV-013",
@@ -357,11 +393,14 @@
         "操作日志记录导入人、时间、文件"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "572f80103367339de5bd924dfc636b1f"
     },
     {
       "id": "TC-RV-014",
@@ -384,11 +423,14 @@
         "失败行不影响合法行入库"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "0789fc84e8b71ede3e3ad396b1a8009b"
     },
     {
       "id": "TC-RV-015",
@@ -410,11 +452,14 @@
         "提示文案说明拆分方式"
       ],
       "trace": "F-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "1291dc039a93e4ecba6eb67deb051787"
     },
     {
       "id": "TC-RV-016",
@@ -438,11 +483,14 @@
         "操作日志新增一条对应记录"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "5b6260931b0c2a94412b8775822369c7"
     },
     {
       "id": "TC-RV-017",
@@ -465,11 +513,14 @@
         "关联绑定关系按规则失效，历史数据保留可查"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "5eebacd75100a9a44bb05c15cfb7f171"
     },
     {
       "id": "TC-RV-018",
@@ -492,11 +543,14 @@
         "唯一键能否复用与需求一致"
       ],
       "trace": "F-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "d99deef9a495bd41de087d45c4e618ca"
     },
     {
       "id": "TC-RV-019",
@@ -519,11 +573,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "e2b174a3e68d8ff966f31647b965c775"
     },
     {
       "id": "TC-RV-020",
@@ -546,11 +603,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "7d6f99fed745bab684816584ce380da2"
     },
     {
       "id": "TC-RV-021",
@@ -573,11 +633,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "de33b0fd4921d3202551356bad225391"
     },
     {
       "id": "TC-RV-022",
@@ -600,11 +663,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "64dd53c294fef6967ad97c9dd43d8dc4"
     },
     {
       "id": "TC-RV-023",
@@ -627,11 +693,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "735b54866f90f7397d2482b64b437088"
     },
     {
       "id": "TC-RV-024",
@@ -654,11 +723,14 @@
         "异常数据未被写入，操作日志有记录"
       ],
       "trace": "异常与边界表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "b67877f71dfbe39735faab84db64978d"
     },
     {
       "id": "TC-RV-025",
@@ -680,11 +752,14 @@
         "越权日志有记录"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "通过",
+      "actual": "实测（localhost:8091）：无 token 访问 /api/dataDictionary/getAllDictionary 与 /api/baseUserInfo/getMyInfo，均返回 success=false、code=LOGIN_ERROR、message=token为空；无效 token 返回 message=token失效，请重新登录；有效 token 时正常返回数据。未登录状态未返回任何业务数据，拦截生效。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "aa5bee6cba2a678a16b3e7e5bda4d440"
     },
     {
       "id": "TC-RV-026",
@@ -706,11 +781,14 @@
         "越权行为写入审计日志"
       ],
       "trace": "RQ-SEC-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统仅存在 1 个管理员账号（admin / 角色 005888），无低权限账号可构造越权；且系统无「测试角色扮演文档」实体数据，无法定位越权目标。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "7e04e0bbc29f44e82b767d5bea3488ce"
     },
     {
       "id": "TC-RV-027",
@@ -731,11 +809,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "3f5f8c14462bd22efc83b6a632f5b6ec"
     },
     {
       "id": "TC-RV-028",
@@ -756,11 +837,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "7b584c6acf2edfe5eb1916fc338bf0a1"
     },
     {
       "id": "TC-RV-029",
@@ -781,11 +865,14 @@
         "无超时与错误响应，CPU/内存无异常增长"
       ],
       "trace": "非功能需求补充表",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "d52e01bc66611eb397d233b05e3f22b7"
     },
     {
       "id": "TC-RV-030",
@@ -805,11 +892,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "16440cc7972b49b73db561617a19f20c"
     },
     {
       "id": "TC-RV-031",
@@ -829,11 +919,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "812db9a36608d4f0406c6246fc32c681"
     },
     {
       "id": "TC-RV-032",
@@ -853,11 +946,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "5c185673d2bb9687edc506dfa48dfc48"
     },
     {
       "id": "TC-RV-033",
@@ -877,11 +973,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "43868c3c7f9f6b642ae79ae59a2faac0"
     },
     {
       "id": "TC-RV-034",
@@ -901,11 +1000,14 @@
         "实际结果与验收标准一致，无偏差"
       ],
       "trace": "AC-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "642af35c28dd3691bdc956e52fba553c"
     },
     {
       "id": "TC-RV-035",
@@ -926,11 +1028,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-01",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "115b3b05d3bcc263c8e86a40b07cb8a0"
     },
     {
       "id": "TC-RV-036",
@@ -951,11 +1056,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-02",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "28dd95986f0b0469df7bbf91fc03b6cd"
     },
     {
       "id": "TC-RV-037",
@@ -976,11 +1084,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-03",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "ca2731c8d4bbcd5621343142e22bdd66"
     },
     {
       "id": "TC-RV-038",
@@ -1001,11 +1112,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-04",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "7dbab58f7b627c5eecf190470d957a37"
     },
     {
       "id": "TC-RV-039",
@@ -1026,11 +1140,14 @@
         "无不满足规则的记录产生，日志可查"
       ],
       "trace": "R-RV-05",
-      "status": "未执行",
-      "actual": "",
-      "executor": "",
-      "executedAt": "",
-      "bugId": ""
+      "status": "跳过",
+      "actual": "阻塞：系统（localhost:8091）不存在「测试角色扮演文档」实体模块。该文档是课程过程记录，不是系统功能：后端 156 个接口中无对应 CRUD 接口，前端静态资源无相关页面与路由，数据库无对应表，故本用例无界面与接口可执行。",
+      "executor": "彭鑫",
+      "executedAt": "2026-12-29 11:44:07",
+      "bugId": "",
+      "studentId": "249970921",
+      "deviceId": "E516-E521-91E7-DC02",
+      "signature": "dad924eadb6c192968eea6d97caafd8c"
     }
   ],
   "qualityGate": [
