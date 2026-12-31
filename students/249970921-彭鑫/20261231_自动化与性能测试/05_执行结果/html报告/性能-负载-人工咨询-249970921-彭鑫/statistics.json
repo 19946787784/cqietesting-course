@@ -1,0 +1,50 @@
+{
+  "登录 POST /baseUserInfo/login" : {
+    "transaction" : "登录 POST /baseUserInfo/login",
+    "sampleCount" : 1,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 368.0,
+    "medianResTime" : 368.0,
+    "minResTime" : 368.0,
+    "maxResTime" : 368.0,
+    "pct1ResTime" : 368.0,
+    "pct2ResTime" : 368.0,
+    "pct3ResTime" : 368.0,
+    "throughput" : 2.717391304347826,
+    "receivedKBytesPerSec" : 1.7275602921195652,
+    "sentKBytesPerSec" : 0.7695737092391305
+  },
+  "P3 护士留言板分页 POST /chatConsultationRecord/getNurseHistoryChat" : {
+    "transaction" : "P3 护士留言板分页 POST /chatConsultationRecord/getNurseHistoryChat",
+    "sampleCount" : 170830,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 2.9791195925774097,
+    "medianResTime" : 3.0,
+    "minResTime" : 1.0,
+    "maxResTime" : 67.0,
+    "pct1ResTime" : 4.0,
+    "pct2ResTime" : 4.0,
+    "pct3ResTime" : 5.0,
+    "throughput" : 2847.1192146797553,
+    "receivedKBytesPerSec" : 1058.523780463034,
+    "sentKBytesPerSec" : 1395.7557087590208
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 170831,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 2.9812563293547085,
+    "medianResTime" : 3.0,
+    "minResTime" : 1.0,
+    "maxResTime" : 368.0,
+    "pct1ResTime" : 4.0,
+    "pct2ResTime" : 4.0,
+    "pct3ResTime" : 5.0,
+    "throughput" : 2811.5238393048176,
+    "receivedKBytesPerSec" : 1045.2942034158423,
+    "sentKBytesPerSec" : 1378.3022248543473
+  }
+}

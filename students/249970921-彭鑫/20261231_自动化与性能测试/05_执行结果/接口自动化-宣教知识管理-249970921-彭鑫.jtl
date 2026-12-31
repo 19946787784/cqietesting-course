@@ -1,0 +1,31 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1798705684344,23,登录 POST /baseUserInfo/login,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,290,1,1,http://127.0.0.1:8080/baseUserInfo/login,23,0,14
+1798705684717,14,A3-01 文章分页 POST /knowledgePush/queryByPage,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,1313,498,1,1,http://127.0.0.1:8080/knowledgePush/queryByPage,14,0,0
+1798705684734,11,A3-02 文章详情 GET /knowledgePush/selectKnowledgeById/2,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,1872,443,1,1,http://127.0.0.1:8080/knowledgePush/selectKnowledgeById/2,11,0,0
+1798705684746,4,A3-反向 不存在的文章 id（期望业务错误）,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,331,448,1,1,http://127.0.0.1:8080/knowledgePush/selectKnowledgeById/999999,4,0,0
+1798705684751,2,A3-反向 无 token 访问文章分页（期望 LOGIN_ERROR）,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,232,258,1,1,http://127.0.0.1:8080/knowledgePush/queryByPage,2,0,0
+1798705684754,5,登录 POST /baseUserInfo/login,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,517,1,1,http://127.0.0.1:8080/baseUserInfo/login,5,0,0
+1798705684762,18,A3-01 文章分页 POST /knowledgePush/queryByPage,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,1312,497,1,1,http://127.0.0.1:8080/knowledgePush/queryByPage,18,0,0
+1798705684781,10,A3-02 文章详情 GET /knowledgePush/selectKnowledgeById/2,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,1872,443,1,1,http://127.0.0.1:8080/knowledgePush/selectKnowledgeById/2,10,0,0
+1798705684792,4,A3-反向 不存在的文章 id（期望业务错误）,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,331,448,1,1,http://127.0.0.1:8080/knowledgePush/selectKnowledgeById/999999,4,0,0
+1798705684797,1,A3-反向 无 token 访问文章分页（期望 LOGIN_ERROR）,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,232,258,1,1,http://127.0.0.1:8080/knowledgePush/queryByPage,1,0,0
+1798705684799,5,登录 POST /baseUserInfo/login,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,517,1,1,http://127.0.0.1:8080/baseUserInfo/login,5,0,0
+1798705684805,15,A3-01 文章分页 POST /knowledgePush/queryByPage,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,1313,497,1,1,http://127.0.0.1:8080/knowledgePush/queryByPage,15,0,0
+1798705684820,9,A3-02 文章详情 GET /knowledgePush/selectKnowledgeById/2,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,1872,443,1,1,http://127.0.0.1:8080/knowledgePush/selectKnowledgeById/2,9,0,0
+1798705684830,7,A3-反向 不存在的文章 id（期望业务错误）,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,331,448,1,1,http://127.0.0.1:8080/knowledgePush/selectKnowledgeById/999999,7,0,0
+1798705684838,2,A3-反向 无 token 访问文章分页（期望 LOGIN_ERROR）,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,232,258,1,1,http://127.0.0.1:8080/knowledgePush/queryByPage,2,0,0
+1798707134863,27,登录 POST /baseUserInfo/login,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,290,1,1,http://127.0.0.1:8080/baseUserInfo/login,26,0,16
+1798707135289,52,A3-01 文章分页 POST /knowledgePush/queryByPage,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,1313,498,1,1,http://127.0.0.1:8080/knowledgePush/queryByPage,52,0,0
+1798707135344,30,A3-02 文章详情 GET /knowledgePush/selectKnowledgeById/2,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,1872,443,1,1,http://127.0.0.1:8080/knowledgePush/selectKnowledgeById/2,30,0,0
+1798707135374,9,A3-反向 不存在的文章 id（期望业务错误）,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,331,448,1,1,http://127.0.0.1:8080/knowledgePush/selectKnowledgeById/999999,8,0,0
+1798707135384,2,A3-反向 无 token 访问文章分页（期望 LOGIN_ERROR）,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,232,258,1,1,http://127.0.0.1:8080/knowledgePush/queryByPage,1,0,0
+1798707135386,6,登录 POST /baseUserInfo/login,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,517,1,1,http://127.0.0.1:8080/baseUserInfo/login,6,0,0
+1798707135395,23,A3-01 文章分页 POST /knowledgePush/queryByPage,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,1312,497,1,1,http://127.0.0.1:8080/knowledgePush/queryByPage,23,0,0
+1798707135420,11,A3-02 文章详情 GET /knowledgePush/selectKnowledgeById/2,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,1872,443,1,1,http://127.0.0.1:8080/knowledgePush/selectKnowledgeById/2,11,0,0
+1798707135432,5,A3-反向 不存在的文章 id（期望业务错误）,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,331,448,1,1,http://127.0.0.1:8080/knowledgePush/selectKnowledgeById/999999,4,0,0
+1798707135437,1,A3-反向 无 token 访问文章分页（期望 LOGIN_ERROR）,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,232,258,1,1,http://127.0.0.1:8080/knowledgePush/queryByPage,1,0,0
+1798707135439,4,登录 POST /baseUserInfo/login,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,517,1,1,http://127.0.0.1:8080/baseUserInfo/login,4,0,0
+1798707135444,14,A3-01 文章分页 POST /knowledgePush/queryByPage,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,1313,497,1,1,http://127.0.0.1:8080/knowledgePush/queryByPage,14,0,0
+1798707135459,11,A3-02 文章详情 GET /knowledgePush/selectKnowledgeById/2,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,1872,443,1,1,http://127.0.0.1:8080/knowledgePush/selectKnowledgeById/2,11,0,0
+1798707135470,5,A3-反向 不存在的文章 id（期望业务错误）,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,331,448,1,1,http://127.0.0.1:8080/knowledgePush/selectKnowledgeById/999999,5,0,0
+1798707135475,1,A3-反向 无 token 访问文章分页（期望 LOGIN_ERROR）,200,,宣教知识-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,232,258,1,1,http://127.0.0.1:8080/knowledgePush/queryByPage,1,0,0

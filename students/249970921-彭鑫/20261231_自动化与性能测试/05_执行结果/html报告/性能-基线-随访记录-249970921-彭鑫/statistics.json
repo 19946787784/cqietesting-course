@@ -1,0 +1,50 @@
+{
+  "登录 POST /baseUserInfo/login" : {
+    "transaction" : "登录 POST /baseUserInfo/login",
+    "sampleCount" : 1,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 24.0,
+    "medianResTime" : 24.0,
+    "minResTime" : 24.0,
+    "maxResTime" : 24.0,
+    "pct1ResTime" : 24.0,
+    "pct2ResTime" : 24.0,
+    "pct3ResTime" : 24.0,
+    "throughput" : 41.666666666666664,
+    "receivedKBytesPerSec" : 26.4892578125,
+    "sentKBytesPerSec" : 11.800130208333334
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 16216,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 1.6576221016280157,
+    "medianResTime" : 1.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 24.0,
+    "pct1ResTime" : 3.0,
+    "pct2ResTime" : 3.0,
+    "pct3ResTime" : 5.0,
+    "throughput" : 533.4561484308177,
+    "receivedKBytesPerSec" : 198.34094245509573,
+    "sentKBytesPerSec" : 258.907125108971
+  },
+  "P1 随访记录分页 POST /recordFollowUp/queryBasicRecordByPage" : {
+    "transaction" : "P1 随访记录分页 POST /recordFollowUp/queryBasicRecordByPage",
+    "sampleCount" : 16215,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 1.6562442183163693,
+    "medianResTime" : 1.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 19.0,
+    "pct1ResTime" : 3.0,
+    "pct2ResTime" : 3.0,
+    "pct3ResTime" : 5.0,
+    "throughput" : 540.5720762768369,
+    "receivedKBytesPerSec" : 200.97787126825244,
+    "sentKBytesPerSec" : 262.367501864832
+  }
+}

@@ -1,0 +1,49 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1798705678087,22,A1-01 登录 POST /baseUserInfo/login,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,290,1,1,http://127.0.0.1:8080/baseUserInfo/login,22,0,14
+1798705678450,7,A1-02 用户分页 POST /baseUserInfo/page,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,2527,477,1,1,http://127.0.0.1:8080/baseUserInfo/page,7,0,0
+1798705678460,6,A1-03 用户详情 GET /baseUserInfo/detail/1,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,557,429,1,1,http://127.0.0.1:8080/baseUserInfo/detail/1,6,0,0
+1798705678467,3,A1-06 护士下拉 GET /baseUserInfo/ddlist/1,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,334,429,1,1,http://127.0.0.1:8080/baseUserInfo/ddlist/1,3,0,0
+1798705678471,4,A1-07 管理员列表 GET /baseUserInfo/admin/list,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,361,431,1,1,http://127.0.0.1:8080/baseUserInfo/admin/list,4,0,0
+1798705678476,4,A1-04 缺陷复现 用户分页带 name 过滤（当前实现返回参数格式错误）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,335,492,1,1,http://127.0.0.1:8080/baseUserInfo/page,4,0,0
+1798705678480,4,A1-反向 错误密码登录（期望 success=false）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,325,530,1,1,http://127.0.0.1:8080/baseUserInfo/login,4,0,0
+1798705678485,2,A1-反向 无 token 访问用户分页（期望 LOGIN_ERROR）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,232,250,1,1,http://127.0.0.1:8080/baseUserInfo/page,2,0,0
+1798705678487,5,A1-01 登录 POST /baseUserInfo/login,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,517,1,1,http://127.0.0.1:8080/baseUserInfo/login,5,0,0
+1798705678495,6,A1-02 用户分页 POST /baseUserInfo/page,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,1390,476,1,1,http://127.0.0.1:8080/baseUserInfo/page,6,0,0
+1798705678502,5,A1-03 用户详情 GET /baseUserInfo/detail/1,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,557,429,1,1,http://127.0.0.1:8080/baseUserInfo/detail/1,5,0,0
+1798705678508,4,A1-06 护士下拉 GET /baseUserInfo/ddlist/1,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,334,429,1,1,http://127.0.0.1:8080/baseUserInfo/ddlist/1,4,0,0
+1798705678513,5,A1-07 管理员列表 GET /baseUserInfo/admin/list,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,361,431,1,1,http://127.0.0.1:8080/baseUserInfo/admin/list,5,0,0
+1798705678519,3,A1-04 缺陷复现 用户分页带 name 过滤（当前实现返回参数格式错误）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,335,492,1,1,http://127.0.0.1:8080/baseUserInfo/page,3,0,0
+1798705678523,3,A1-反向 错误密码登录（期望 success=false）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,325,530,1,1,http://127.0.0.1:8080/baseUserInfo/login,3,0,0
+1798705678527,1,A1-反向 无 token 访问用户分页（期望 LOGIN_ERROR）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,232,250,1,1,http://127.0.0.1:8080/baseUserInfo/page,1,0,0
+1798705678529,4,A1-01 登录 POST /baseUserInfo/login,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,517,1,1,http://127.0.0.1:8080/baseUserInfo/login,4,0,0
+1798705678535,7,A1-02 用户分页 POST /baseUserInfo/page,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,4679,477,1,1,http://127.0.0.1:8080/baseUserInfo/page,7,0,0
+1798705678543,6,A1-03 用户详情 GET /baseUserInfo/detail/1,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,557,429,1,1,http://127.0.0.1:8080/baseUserInfo/detail/1,6,0,0
+1798705678550,4,A1-06 护士下拉 GET /baseUserInfo/ddlist/1,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,334,429,1,1,http://127.0.0.1:8080/baseUserInfo/ddlist/1,4,0,0
+1798705678554,4,A1-07 管理员列表 GET /baseUserInfo/admin/list,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,361,431,1,1,http://127.0.0.1:8080/baseUserInfo/admin/list,4,0,0
+1798705678559,3,A1-04 缺陷复现 用户分页带 name 过滤（当前实现返回参数格式错误）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,335,492,1,1,http://127.0.0.1:8080/baseUserInfo/page,3,0,0
+1798705678563,3,A1-反向 错误密码登录（期望 success=false）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,325,530,1,1,http://127.0.0.1:8080/baseUserInfo/login,3,0,0
+1798705678567,1,A1-反向 无 token 访问用户分页（期望 LOGIN_ERROR）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,232,250,1,1,http://127.0.0.1:8080/baseUserInfo/page,1,0,0
+1798707127665,373,A1-01 登录 POST /baseUserInfo/login,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,290,1,1,http://127.0.0.1:8080/baseUserInfo/login,372,0,15
+1798707128510,127,A1-02 用户分页 POST /baseUserInfo/page,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,2527,477,1,1,http://127.0.0.1:8080/baseUserInfo/page,127,0,0
+1798707128639,73,A1-03 用户详情 GET /baseUserInfo/detail/1,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,557,429,1,1,http://127.0.0.1:8080/baseUserInfo/detail/1,73,0,0
+1798707128714,10,A1-06 护士下拉 GET /baseUserInfo/ddlist/1,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,334,429,1,1,http://127.0.0.1:8080/baseUserInfo/ddlist/1,10,0,0
+1798707128725,8,A1-07 管理员列表 GET /baseUserInfo/admin/list,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,361,431,1,1,http://127.0.0.1:8080/baseUserInfo/admin/list,8,0,0
+1798707128734,9,A1-04 缺陷复现 用户分页带 name 过滤（当前实现返回参数格式错误）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,335,492,1,1,http://127.0.0.1:8080/baseUserInfo/page,9,0,0
+1798707128744,6,A1-反向 错误密码登录（期望 success=false）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,325,530,1,1,http://127.0.0.1:8080/baseUserInfo/login,6,0,0
+1798707128751,1,A1-反向 无 token 访问用户分页（期望 LOGIN_ERROR）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,232,250,1,1,http://127.0.0.1:8080/baseUserInfo/page,1,0,0
+1798707128753,6,A1-01 登录 POST /baseUserInfo/login,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,517,1,1,http://127.0.0.1:8080/baseUserInfo/login,6,0,0
+1798707128761,11,A1-02 用户分页 POST /baseUserInfo/page,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,1390,476,1,1,http://127.0.0.1:8080/baseUserInfo/page,10,0,0
+1798707128773,8,A1-03 用户详情 GET /baseUserInfo/detail/1,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,557,429,1,1,http://127.0.0.1:8080/baseUserInfo/detail/1,8,0,0
+1798707128781,6,A1-06 护士下拉 GET /baseUserInfo/ddlist/1,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,334,429,1,1,http://127.0.0.1:8080/baseUserInfo/ddlist/1,6,0,0
+1798707128787,5,A1-07 管理员列表 GET /baseUserInfo/admin/list,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,361,431,1,1,http://127.0.0.1:8080/baseUserInfo/admin/list,5,0,0
+1798707128793,3,A1-04 缺陷复现 用户分页带 name 过滤（当前实现返回参数格式错误）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,335,492,1,1,http://127.0.0.1:8080/baseUserInfo/page,3,0,0
+1798707128797,4,A1-反向 错误密码登录（期望 success=false）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,325,530,1,1,http://127.0.0.1:8080/baseUserInfo/login,4,0,0
+1798707128802,2,A1-反向 无 token 访问用户分页（期望 LOGIN_ERROR）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,232,250,1,1,http://127.0.0.1:8080/baseUserInfo/page,2,0,0
+1798707128805,6,A1-01 登录 POST /baseUserInfo/login,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,517,1,1,http://127.0.0.1:8080/baseUserInfo/login,6,0,0
+1798707128813,11,A1-02 用户分页 POST /baseUserInfo/page,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,4679,477,1,1,http://127.0.0.1:8080/baseUserInfo/page,11,0,0
+1798707128825,8,A1-03 用户详情 GET /baseUserInfo/detail/1,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,557,429,1,1,http://127.0.0.1:8080/baseUserInfo/detail/1,7,0,0
+1798707128833,6,A1-06 护士下拉 GET /baseUserInfo/ddlist/1,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,334,429,1,1,http://127.0.0.1:8080/baseUserInfo/ddlist/1,6,0,0
+1798707128839,6,A1-07 管理员列表 GET /baseUserInfo/admin/list,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,361,431,1,1,http://127.0.0.1:8080/baseUserInfo/admin/list,6,0,0
+1798707128845,4,A1-04 缺陷复现 用户分页带 name 过滤（当前实现返回参数格式错误）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,335,492,1,1,http://127.0.0.1:8080/baseUserInfo/page,4,0,0
+1798707128849,4,A1-反向 错误密码登录（期望 success=false）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,325,530,1,1,http://127.0.0.1:8080/baseUserInfo/login,4,0,0
+1798707128853,1,A1-反向 无 token 访问用户分页（期望 LOGIN_ERROR）,200,,用户管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,232,250,1,1,http://127.0.0.1:8080/baseUserInfo/page,1,0,0

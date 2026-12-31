@@ -1,0 +1,49 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1798705681194,23,登录 POST /baseUserInfo/login,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,290,1,1,http://127.0.0.1:8080/baseUserInfo/login,22,0,14
+1798705681593,8,A2-01 患者分页 POST /basePatientInfo/page,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,4800,480,1,1,http://127.0.0.1:8080/basePatientInfo/page,7,0,0
+1798705681603,6,A2-02 关联患者分页 POST /basePatientInfo/queryPatientByPage,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,381,494,1,1,http://127.0.0.1:8080/basePatientInfo/queryPatientByPage,6,0,0
+1798705681610,5,A2-03 患者详情 GET /basePatientInfo/detail/42,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,433,1,1,http://127.0.0.1:8080/basePatientInfo/detail/42,5,0,0
+1798705681617,4,A2-06 预约链接 POST /basePatientInfo/getLink,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,468,1,1,http://127.0.0.1:8080/basePatientInfo/getLink,4,0,0
+1798705681622,3,A2-04 缺陷复现 患者分页带 patientName 过滤（当前实现返回参数格式错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,335,519,1,1,http://127.0.0.1:8080/basePatientInfo/queryPatientByPage,3,0,0
+1798705681626,4,A2-反向 分页参数为空（期望参数类错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,450,1,1,http://127.0.0.1:8080/basePatientInfo/page,4,0,0
+1798705681631,5,A2-反向 不存在的患者 id（期望业务错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,437,1,1,http://127.0.0.1:8080/basePatientInfo/detail/999999,5,0,0
+1798705681637,4,登录 POST /baseUserInfo/login,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,517,1,1,http://127.0.0.1:8080/baseUserInfo/login,4,0,0
+1798705681643,7,A2-01 患者分页 POST /basePatientInfo/page,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,2550,479,1,1,http://127.0.0.1:8080/basePatientInfo/page,7,0,0
+1798705681651,5,A2-02 关联患者分页 POST /basePatientInfo/queryPatientByPage,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,380,493,1,1,http://127.0.0.1:8080/basePatientInfo/queryPatientByPage,5,0,0
+1798705681657,5,A2-03 患者详情 GET /basePatientInfo/detail/42,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,433,1,1,http://127.0.0.1:8080/basePatientInfo/detail/42,5,0,0
+1798705681663,4,A2-06 预约链接 POST /basePatientInfo/getLink,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,468,1,1,http://127.0.0.1:8080/basePatientInfo/getLink,4,0,0
+1798705681668,3,A2-04 缺陷复现 患者分页带 patientName 过滤（当前实现返回参数格式错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,335,519,1,1,http://127.0.0.1:8080/basePatientInfo/queryPatientByPage,3,0,0
+1798705681672,4,A2-反向 分页参数为空（期望参数类错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,450,1,1,http://127.0.0.1:8080/basePatientInfo/page,4,0,0
+1798705681676,6,A2-反向 不存在的患者 id（期望业务错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,437,1,1,http://127.0.0.1:8080/basePatientInfo/detail/999999,6,0,0
+1798705681684,5,登录 POST /baseUserInfo/login,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,517,1,1,http://127.0.0.1:8080/baseUserInfo/login,5,0,0
+1798705681691,9,A2-01 患者分页 POST /basePatientInfo/page,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,9328,480,1,1,http://127.0.0.1:8080/basePatientInfo/page,9,0,0
+1798705681702,6,A2-02 关联患者分页 POST /basePatientInfo/queryPatientByPage,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,381,494,1,1,http://127.0.0.1:8080/basePatientInfo/queryPatientByPage,6,0,0
+1798705681709,4,A2-03 患者详情 GET /basePatientInfo/detail/42,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,433,1,1,http://127.0.0.1:8080/basePatientInfo/detail/42,4,0,0
+1798705681713,4,A2-06 预约链接 POST /basePatientInfo/getLink,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,468,1,1,http://127.0.0.1:8080/basePatientInfo/getLink,4,0,0
+1798705681717,3,A2-04 缺陷复现 患者分页带 patientName 过滤（当前实现返回参数格式错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,335,519,1,1,http://127.0.0.1:8080/basePatientInfo/queryPatientByPage,3,0,0
+1798705681721,2,A2-反向 分页参数为空（期望参数类错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,450,1,1,http://127.0.0.1:8080/basePatientInfo/page,2,0,0
+1798705681723,3,A2-反向 不存在的患者 id（期望业务错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,437,1,1,http://127.0.0.1:8080/basePatientInfo/detail/999999,3,0,0
+1798707131509,24,登录 POST /baseUserInfo/login,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,290,1,1,http://127.0.0.1:8080/baseUserInfo/login,24,0,14
+1798707131897,24,A2-01 患者分页 POST /basePatientInfo/page,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,4800,480,1,1,http://127.0.0.1:8080/basePatientInfo/page,24,0,0
+1798707131923,72,A2-02 关联患者分页 POST /basePatientInfo/queryPatientByPage,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,381,494,1,1,http://127.0.0.1:8080/basePatientInfo/queryPatientByPage,72,0,0
+1798707131996,11,A2-03 患者详情 GET /basePatientInfo/detail/42,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,433,1,1,http://127.0.0.1:8080/basePatientInfo/detail/42,11,0,0
+1798707132008,53,A2-06 预约链接 POST /basePatientInfo/getLink,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,468,1,1,http://127.0.0.1:8080/basePatientInfo/getLink,53,0,0
+1798707132061,5,A2-04 缺陷复现 患者分页带 patientName 过滤（当前实现返回参数格式错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,335,519,1,1,http://127.0.0.1:8080/basePatientInfo/queryPatientByPage,5,0,0
+1798707132067,4,A2-反向 分页参数为空（期望参数类错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,450,1,1,http://127.0.0.1:8080/basePatientInfo/page,4,0,0
+1798707132072,6,A2-反向 不存在的患者 id（期望业务错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,437,1,1,http://127.0.0.1:8080/basePatientInfo/detail/999999,6,0,0
+1798707132079,5,登录 POST /baseUserInfo/login,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,517,1,1,http://127.0.0.1:8080/baseUserInfo/login,5,0,0
+1798707132086,12,A2-01 患者分页 POST /basePatientInfo/page,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,2550,479,1,1,http://127.0.0.1:8080/basePatientInfo/page,12,0,0
+1798707132099,8,A2-02 关联患者分页 POST /basePatientInfo/queryPatientByPage,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,380,493,1,1,http://127.0.0.1:8080/basePatientInfo/queryPatientByPage,8,0,0
+1798707132108,7,A2-03 患者详情 GET /basePatientInfo/detail/42,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,433,1,1,http://127.0.0.1:8080/basePatientInfo/detail/42,7,0,0
+1798707132115,7,A2-06 预约链接 POST /basePatientInfo/getLink,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,468,1,1,http://127.0.0.1:8080/basePatientInfo/getLink,7,0,0
+1798707132122,4,A2-04 缺陷复现 患者分页带 patientName 过滤（当前实现返回参数格式错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,335,519,1,1,http://127.0.0.1:8080/basePatientInfo/queryPatientByPage,4,0,0
+1798707132127,5,A2-反向 分页参数为空（期望参数类错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,450,1,1,http://127.0.0.1:8080/basePatientInfo/page,5,0,0
+1798707132133,7,A2-反向 不存在的患者 id（期望业务错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,437,1,1,http://127.0.0.1:8080/basePatientInfo/detail/999999,7,0,0
+1798707132141,5,登录 POST /baseUserInfo/login,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,651,517,1,1,http://127.0.0.1:8080/baseUserInfo/login,5,0,0
+1798707132147,12,A2-01 患者分页 POST /basePatientInfo/page,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,9328,480,1,1,http://127.0.0.1:8080/basePatientInfo/page,12,0,0
+1798707132161,10,A2-02 关联患者分页 POST /basePatientInfo/queryPatientByPage,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,381,494,1,1,http://127.0.0.1:8080/basePatientInfo/queryPatientByPage,10,0,0
+1798707132172,8,A2-03 患者详情 GET /basePatientInfo/detail/42,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,433,1,1,http://127.0.0.1:8080/basePatientInfo/detail/42,8,0,0
+1798707132181,8,A2-06 预约链接 POST /basePatientInfo/getLink,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,468,1,1,http://127.0.0.1:8080/basePatientInfo/getLink,8,0,0
+1798707132189,4,A2-04 缺陷复现 患者分页带 patientName 过滤（当前实现返回参数格式错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,335,519,1,1,http://127.0.0.1:8080/basePatientInfo/queryPatientByPage,4,0,0
+1798707132193,4,A2-反向 分页参数为空（期望参数类错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,450,1,1,http://127.0.0.1:8080/basePatientInfo/page,4,0,0
+1798707132198,5,A2-反向 不存在的患者 id（期望业务错误）,200,,患者管理-接口自动化（CSV 数据驱动 3 轮） 1-1,text,true,,358,437,1,1,http://127.0.0.1:8080/basePatientInfo/detail/999999,5,0,0

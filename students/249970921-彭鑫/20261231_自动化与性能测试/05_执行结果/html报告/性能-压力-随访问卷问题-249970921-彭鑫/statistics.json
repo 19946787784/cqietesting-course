@@ -1,0 +1,50 @@
+{
+  "登录 POST /baseUserInfo/login" : {
+    "transaction" : "登录 POST /baseUserInfo/login",
+    "sampleCount" : 1,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 23.0,
+    "medianResTime" : 23.0,
+    "minResTime" : 23.0,
+    "maxResTime" : 23.0,
+    "pct1ResTime" : 23.0,
+    "pct2ResTime" : 23.0,
+    "pct3ResTime" : 23.0,
+    "throughput" : 43.47826086956522,
+    "receivedKBytesPerSec" : 27.640964673913043,
+    "sentKBytesPerSec" : 12.313179347826088
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 46915,
+    "errorCount" : 19933,
+    "errorPct" : 42.487476,
+    "meanResTime" : 4.28818075242465,
+    "medianResTime" : 1.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 28.0,
+    "pct1ResTime" : 10.0,
+    "pct2ResTime" : 11.0,
+    "pct3ResTime" : 11.0,
+    "throughput" : 1031.801886999934,
+    "receivedKBytesPerSec" : 2487.328720873012,
+    "sentKBytesPerSec" : 287.4311086262069
+  },
+  "P2 问卷问题分页 POST /recordProblem/queryBaseProblemByPage" : {
+    "transaction" : "P2 问卷问题分页 POST /recordProblem/queryBaseProblemByPage",
+    "sampleCount" : 46914,
+    "errorCount" : 19933,
+    "errorPct" : 42.488384,
+    "meanResTime" : 4.287781898793557,
+    "medianResTime" : 1.0,
+    "minResTime" : 0.0,
+    "maxResTime" : 28.0,
+    "pct1ResTime" : 10.0,
+    "pct2ResTime" : 11.0,
+    "pct3ResTime" : 11.0,
+    "throughput" : 1042.3711867042905,
+    "receivedKBytesPerSec" : 2512.8471985954966,
+    "sentKBytesPerSec" : 290.3753166174151
+  }
+}
